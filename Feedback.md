@@ -11,8 +11,7 @@
  Da Vinchi SW Education Institute support (Under 3,000,000/month)
  
 #### March 25, 2019
-- TA<br>
- ????? 
+- Common comments<br>
+ Please be in detail.<br>
+ Draw a system architecture and explain your member's part.<br>
 
-- Professor Notice<br>
- 
