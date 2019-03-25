@@ -13,5 +13,5 @@
 #### March 25, 2019
 - Common comments<br>
  Please be in detail.<br>
- Draw a system architecture and explain your member's part.<br>
+ Draw a whole system architecture and explain your member's part.<br>
 
