@@ -10,3 +10,9 @@
 - Professor Notice<br>
  Da Vinchi SW Education Institute support (Under 3,000,000/month)
  
+#### March 25, 2019
+- TA<br>
+ ????? 
+
+- Professor Notice<br>
+ 
