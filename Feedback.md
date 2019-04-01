@@ -15,3 +15,7 @@
  Please be in detail.<br>
  Draw a whole system architecture and explain your member's part.<br>
 
+#### April 1, 2019
+- TA<br>
+ Describe what types of algorithms your team use.<br>
+ Describe why your team choose specific algorithms (API).<br>
