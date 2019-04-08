@@ -19,3 +19,7 @@
 - TA<br>
  Describe what types of algorithms your team use.<br>
  Describe why your team choose specific algorithms (API).<br>
+
+#### April 8, 2019
+- TA<br>
+ no comments<br>
