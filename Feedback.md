@@ -23,3 +23,11 @@
 #### April 8, 2019
 - TA<br>
  no comments<br>
+
+#### April 15, 2019
+- Professor<br>
+ How to move pieces using a robot arm?<br>
+ How to implement process capture pieces?<br>
+ Is it possible to play a game with reasonable response time?<br>
+ openCV heavy library => Time Consuming<br>
+ Battling process<br>
