@@ -31,3 +31,11 @@
  Is it possible to play a game with reasonable response time?<br>
  openCV heavy library => Time Consuming<br>
  Battling process<br>
+
+#### April 15, 2019
+- TA<br>
+ Speed enough<br>
+ Image Process - Image detection, Image recognition<br>
+ Image Recognition doesn't exist<br>
+ How to recognize object? (King, Knight,,,,)<br>
+ Importance of camera location => Because of lights<br>
