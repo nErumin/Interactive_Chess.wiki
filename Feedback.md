@@ -32,7 +32,7 @@
  openCV heavy library => Time Consuming<br>
  Battling process<br>
 
-#### April 15, 2019
+#### May 13, 2019
 - TA<br>
  Speed enough<br>
  Image Process - Image detection, Image recognition<br>
