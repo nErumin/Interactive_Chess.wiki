@@ -5,7 +5,8 @@
 ### 2. Feedback
 #### May 20, 2019
 - TA<br>
- 
+ Change terminology [Class diagram X, Communication Architecture () O]
+ Is logic of game implemented?
 
 #### May 13, 2019
 - TA<br>
