@@ -3,6 +3,12 @@
 - Mainly feedbacks will be written.
 
 ### 2. Feedback
+#### Jun 3, 2019
+- Final presentation
+
+#### May 27, 2019
+- Absent a class
+
 #### May 20, 2019
 - TA<br>
  Change terminology [Class diagram X, Communication Architecture () O]
@@ -45,7 +51,6 @@
 - Professor Notice<br>
  Da Vinchi SW Education Institute support (Under 3,000,000/month)
  
-
 
 
 
