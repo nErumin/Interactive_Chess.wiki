@@ -1,4 +1,4 @@
-<Picture>
+<Picture><br>
 # Group Explanation
 We are Chung-Ang University students. We started this project for our capstone design(2). All of our members are senior, so we hope to develop what we want to do, also implement everything we learned.
 - Network
@@ -23,12 +23,12 @@ IDE; Visual Studio, Arduino IDE, QT
 HW: OpenCR, Actuator (motor: XM430-W350-T), camera, chess set
 
 # Demonstration
-<Picture>
-- Robot wins the chess game (Real world)
-https://www.youtube.com/watch?v=1aecOfKBKiU&feature=youtu.be
-- Robot wins the chess game (Computer)
-https://www.youtube.com/watch?v=XsCpmZ-Ydfw
-- Human wins the chess game (Real world)
-https://www.youtube.com/watch?v=UinnM_FG_F4
-- Human wins the chess game (Computer)
-https://www.youtube.com/watch?v=fsOUAyl6mjA
+<Picture><br>
+- Robot wins the chess game (Real world)<br>
+https://www.youtube.com/watch?v=1aecOfKBKiU&feature=youtu.be<br>
+- Robot wins the chess game (Computer)<br>
+https://www.youtube.com/watch?v=XsCpmZ-Ydfw<br>
+- Human wins the chess game (Real world)<br>
+https://www.youtube.com/watch?v=UinnM_FG_F4<br>
+- Human wins the chess game (Computer)<br>
+https://www.youtube.com/watch?v=fsOUAyl6mjA<br>
