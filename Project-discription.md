@@ -31,7 +31,6 @@ https://www.youtube.com/watch?v=XsCpmZ-Ydfw<br>
 - Human wins the chess game (Real world)<br>
 https://www.youtube.com/watch?v=UinnM_FG_F4<br>
 - Human wins the chess game (Computer)<br>
-https://www.youtube.com/watch?v=fsOUAyl6mjA<br>
-<br>
+https://www.youtube.com/watch?v=fsOUAyl6mjA<br><br>
 - New edited film<br>
-https://youtu.be/Atcwldjs0lo
+https://youtu.be/Atcwldjs0lo<br>
