@@ -1,4 +1,4 @@
-<Picture><br>
+<Picture>
 # Project purpose<br>
 Our project goal is building chess system with robot arm. Person can play chess game alone in the real world. If person moves a chess piece, vision checks the board. Based on the board information, AI makes a decision to move a piece. Finally, robot arm makes a move.
 
