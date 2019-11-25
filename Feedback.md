@@ -1,6 +1,6 @@
 ### 1. Information
-- This page made for several reasons.
-- Mainly feedbacks will be written.
+- This page made for recording class feedbacks.
+- Teaching Assistant (TA) and Professor will give us our project feedback.
 
 ### 2. Feedback
 #### Jun 3, 2019
